@@ -1,0 +1,143 @@
+{
+  "small_graphs": [
+    {
+      "name": "SmallGraph1_Sparse",
+      "vertices": 4,
+      "edges": [
+        {"src": 0, "dest": 1, "weight": 2},
+        {"src": 1, "dest": 2, "weight": 3},
+        {"src": 2, "dest": 3, "weight": 4}
+      ]
+    },
+    {
+      "name": "SmallGraph2_Dense",
+      "vertices": 5,
+      "edges": [
+        {"src": 0, "dest": 1, "weight": 1},
+        {"src": 0, "dest": 2, "weight": 5},
+        {"src": 0, "dest": 3, "weight": 3},
+        {"src": 1, "dest": 2, "weight": 2},
+        {"src": 1, "dest": 4, "weight": 6},
+        {"src": 2, "dest": 3, "weight": 4},
+        {"src": 3, "dest": 4, "weight": 7}
+      ]
+    }
+  ],
+
+  "medium_graphs": [
+    {
+      "name": "MediumGraph1_Sparse",
+      "vertices": 10,
+      "edges": [
+        {"src": 0, "dest": 1, "weight": 3},
+        {"src": 1, "dest": 2, "weight": 5},
+        {"src": 2, "dest": 3, "weight": 2},
+        {"src": 3, "dest": 4, "weight": 4},
+        {"src": 4, "dest": 5, "weight": 6},
+        {"src": 5, "dest": 6, "weight": 1},
+        {"src": 6, "dest": 7, "weight": 7},
+        {"src": 7, "dest": 8, "weight": 2},
+        {"src": 8, "dest": 9, "weight": 3}
+      ]
+    },
+    {
+      "name": "MediumGraph2_Dense",
+      "vertices": 12,
+      "edges": [
+        {"src": 0, "dest": 1, "weight": 2},
+        {"src": 0, "dest": 2, "weight": 3},
+        {"src": 0, "dest": 3, "weight": 1},
+        {"src": 1, "dest": 4, "weight": 5},
+        {"src": 2, "dest": 5, "weight": 2},
+        {"src": 3, "dest": 6, "weight": 3},
+        {"src": 4, "dest": 7, "weight": 4},
+        {"src": 5, "dest": 8, "weight": 1},
+        {"src": 6, "dest": 9, "weight": 2},
+        {"src": 7, "dest": 10, "weight": 3},
+        {"src": 8, "dest": 11, "weight": 5},
+        {"src": 9, "dest": 10, "weight": 2},
+        {"src": 10, "dest": 11, "weight": 4}
+      ]
+    }
+  ],
+
+  "large_graphs": [
+    {
+      "name": "LargeGraph1_Sparse",
+      "vertices": 25,
+      "edges": [
+        {"src": 0, "dest": 1, "weight": 2},
+        {"src": 0, "dest": 5, "weight": 4},
+        {"src": 1, "dest": 2, "weight": 3},
+        {"src": 2, "dest": 6, "weight": 5},
+        {"src": 3, "dest": 7, "weight": 6},
+        {"src": 4, "dest": 8, "weight": 7},
+        {"src": 5, "dest": 9, "weight": 3},
+        {"src": 6, "dest": 10, "weight": 8},
+        {"src": 7, "dest": 11, "weight": 6},
+        {"src": 8, "dest": 12, "weight": 5},
+        {"src": 9, "dest": 13, "weight": 7},
+        {"src": 10, "dest": 14, "weight": 9},
+        {"src": 11, "dest": 15, "weight": 4},
+        {"src": 12, "dest": 16, "weight": 10},
+        {"src": 13, "dest": 17, "weight": 6},
+        {"src": 14, "dest": 18, "weight": 11},
+        {"src": 15, "dest": 19, "weight": 5},
+        {"src": 16, "dest": 20, "weight": 8},
+        {"src": 17, "dest": 21, "weight": 9},
+        {"src": 18, "dest": 22, "weight": 7},
+        {"src": 19, "dest": 23, "weight": 12},
+        {"src": 20, "dest": 24, "weight": 6},
+        {"src": 3, "dest": 9, "weight": 8},
+        {"src": 8, "dest": 14, "weight": 5},
+        {"src": 10, "dest": 20, "weight": 7}
+      ]
+    },
+    {
+      "name": "LargeGraph2_Dense",
+      "vertices": 30,
+      "edges": [
+        {"src": 0, "dest": 1, "weight": 1},
+        {"src": 0, "dest": 2, "weight": 3},
+        {"src": 0, "dest": 3, "weight": 2},
+        {"src": 0, "dest": 4, "weight": 4},
+        {"src": 0, "dest": 5, "weight": 1},
+        {"src": 1, "dest": 2, "weight": 5},
+        {"src": 1, "dest": 3, "weight": 2},
+        {"src": 1, "dest": 4, "weight": 3},
+        {"src": 2, "dest": 3, "weight": 4},
+        {"src": 2, "dest": 4, "weight": 2},
+        {"src": 3, "dest": 5, "weight": 6},
+        {"src": 4, "dest": 6, "weight": 7},
+        {"src": 5, "dest": 6, "weight": 5},
+        {"src": 5, "dest": 7, "weight": 2},
+        {"src": 6, "dest": 8, "weight": 3},
+        {"src": 7, "dest": 9, "weight": 4},
+        {"src": 8, "dest": 9, "weight": 2},
+        {"src": 8, "dest": 10, "weight": 5},
+        {"src": 9, "dest": 10, "weight": 1},
+        {"src": 10, "dest": 11, "weight": 3},
+        {"src": 11, "dest": 12, "weight": 4},
+        {"src": 11, "dest": 13, "weight": 2},
+        {"src": 12, "dest": 14, "weight": 6},
+        {"src": 13, "dest": 15, "weight": 7},
+        {"src": 14, "dest": 16, "weight": 8},
+        {"src": 15, "dest": 17, "weight": 3},
+        {"src": 16, "dest": 18, "weight": 4},
+        {"src": 17, "dest": 19, "weight": 5},
+        {"src": 18, "dest": 20, "weight": 6},
+        {"src": 19, "dest": 21, "weight": 3},
+        {"src": 20, "dest": 22, "weight": 7},
+        {"src": 21, "dest": 23, "weight": 5},
+        {"src": 22, "dest": 24, "weight": 4},
+        {"src": 23, "dest": 25, "weight": 2},
+        {"src": 24, "dest": 26, "weight": 3},
+        {"src": 25, "dest": 27, "weight": 6},
+        {"src": 26, "dest": 28, "weight": 5},
+        {"src": 27, "dest": 29, "weight": 7},
+        {"src": 28, "dest": 29, "weight": 8},
+        {"src": 29, "dest": 0, "weight": 9}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,930 @@
+{
+  "results": [
+    {
+      "graph_id": 1,
+      "input_stats": {
+        "vertices": 4,
+        "edges": 3
+      },
+      "prim": {
+        "mst_edges": [
+          {
+            "from": "V0",
+            "to": "V1",
+            "weight": 2
+          },
+          {
+            "from": "V1",
+            "to": "V2",
+            "weight": 3
+          },
+          {
+            "from": "V2",
+            "to": "V3",
+            "weight": 4
+          }
+        ],
+        "total_cost": 9,
+        "operations_count": 9,
+        "execution_time_ms": 0.2084
+      },
+      "kruskal": {
+        "mst_edges": [
+          {
+            "from": "V0",
+            "to": "V1",
+            "weight": 2
+          },
+          {
+            "from": "V1",
+            "to": "V2",
+            "weight": 3
+          },
+          {
+            "from": "V2",
+            "to": "V3",
+            "weight": 4
+          }
+        ],
+        "total_cost": 9,
+        "operations_count": 3,
+        "execution_time_ms": 5.7466
+      }
+    },
+    {
+      "graph_id": 2,
+      "input_stats": {
+        "vertices": 5,
+        "edges": 7
+      },
+      "prim": {
+        "mst_edges": [
+          {
+            "from": "V0",
+            "to": "V1",
+            "weight": 1
+          },
+          {
+            "from": "V1",
+            "to": "V2",
+            "weight": 2
+          },
+          {
+            "from": "V0",
+            "to": "V3",
+            "weight": 3
+          },
+          {
+            "from": "V1",
+            "to": "V4",
+            "weight": 6
+          }
+        ],
+        "total_cost": 12,
+        "operations_count": 28,
+        "execution_time_ms": 0.0587
+      },
+      "kruskal": {
+        "mst_edges": [
+          {
+            "from": "V0",
+            "to": "V1",
+            "weight": 1
+          },
+          {
+            "from": "V1",
+            "to": "V2",
+            "weight": 2
+          },
+          {
+            "from": "V0",
+            "to": "V3",
+            "weight": 3
+          },
+          {
+            "from": "V1",
+            "to": "V4",
+            "weight": 6
+          }
+        ],
+        "total_cost": 12,
+        "operations_count": 7,
+        "execution_time_ms": 0.0794
+      }
+    },
+    {
+      "graph_id": 3,
+      "input_stats": {
+        "vertices": 10,
+        "edges": 9
+      },
+      "prim": {
+        "mst_edges": [
+          {
+            "from": "V0",
+            "to": "V1",
+            "weight": 3
+          },
+          {
+            "from": "V1",
+            "to": "V2",
+            "weight": 5
+          },
+          {
+            "from": "V2",
+            "to": "V3",
+            "weight": 2
+          },
+          {
+            "from": "V3",
+            "to": "V4",
+            "weight": 4
+          },
+          {
+            "from": "V4",
+            "to": "V5",
+            "weight": 6
+          },
+          {
+            "from": "V5",
+            "to": "V6",
+            "weight": 1
+          },
+          {
+            "from": "V6",
+            "to": "V7",
+            "weight": 7
+          },
+          {
+            "from": "V7",
+            "to": "V8",
+            "weight": 2
+          },
+          {
+            "from": "V8",
+            "to": "V9",
+            "weight": 3
+          }
+        ],
+        "total_cost": 33,
+        "operations_count": 81,
+        "execution_time_ms": 0.095
+      },
+      "kruskal": {
+        "mst_edges": [
+          {
+            "from": "V5",
+            "to": "V6",
+            "weight": 1
+          },
+          {
+            "from": "V2",
+            "to": "V3",
+            "weight": 2
+          },
+          {
+            "from": "V7",
+            "to": "V8",
+            "weight": 2
+          },
+          {
+            "from": "V0",
+            "to": "V1",
+            "weight": 3
+          },
+          {
+            "from": "V8",
+            "to": "V9",
+            "weight": 3
+          },
+          {
+            "from": "V3",
+            "to": "V4",
+            "weight": 4
+          },
+          {
+            "from": "V1",
+            "to": "V2",
+            "weight": 5
+          },
+          {
+            "from": "V4",
+            "to": "V5",
+            "weight": 6
+          },
+          {
+            "from": "V6",
+            "to": "V7",
+            "weight": 7
+          }
+        ],
+        "total_cost": 33,
+        "operations_count": 9,
+        "execution_time_ms": 0.0815
+      }
+    },
+    {
+      "graph_id": 4,
+      "input_stats": {
+        "vertices": 12,
+        "edges": 13
+      },
+      "prim": {
+        "mst_edges": [
+          {
+            "from": "V0",
+            "to": "V3",
+            "weight": 1
+          },
+          {
+            "from": "V0",
+            "to": "V1",
+            "weight": 2
+          },
+          {
+            "from": "V0",
+            "to": "V2",
+            "weight": 3
+          },
+          {
+            "from": "V2",
+            "to": "V5",
+            "weight": 2
+          },
+          {
+            "from": "V5",
+            "to": "V8",
+            "weight": 1
+          },
+          {
+            "from": "V3",
+            "to": "V6",
+            "weight": 3
+          },
+          {
+            "from": "V6",
+            "to": "V9",
+            "weight": 2
+          },
+          {
+            "from": "V9",
+            "to": "V10",
+            "weight": 2
+          },
+          {
+            "from": "V10",
+            "to": "V7",
+            "weight": 3
+          },
+          {
+            "from": "V7",
+            "to": "V4",
+            "weight": 4
+          },
+          {
+            "from": "V10",
+            "to": "V11",
+            "weight": 4
+          }
+        ],
+        "total_cost": 27,
+        "operations_count": 143,
+        "execution_time_ms": 0.1363
+      },
+      "kruskal": {
+        "mst_edges": [
+          {
+            "from": "V0",
+            "to": "V3",
+            "weight": 1
+          },
+          {
+            "from": "V5",
+            "to": "V8",
+            "weight": 1
+          },
+          {
+            "from": "V0",
+            "to": "V1",
+            "weight": 2
+          },
+          {
+            "from": "V2",
+            "to": "V5",
+            "weight": 2
+          },
+          {
+            "from": "V6",
+            "to": "V9",
+            "weight": 2
+          },
+          {
+            "from": "V9",
+            "to": "V10",
+            "weight": 2
+          },
+          {
+            "from": "V0",
+            "to": "V2",
+            "weight": 3
+          },
+          {
+            "from": "V3",
+            "to": "V6",
+            "weight": 3
+          },
+          {
+            "from": "V7",
+            "to": "V10",
+            "weight": 3
+          },
+          {
+            "from": "V4",
+            "to": "V7",
+            "weight": 4
+          },
+          {
+            "from": "V10",
+            "to": "V11",
+            "weight": 4
+          }
+        ],
+        "total_cost": 27,
+        "operations_count": 13,
+        "execution_time_ms": 0.114
+      }
+    },
+    {
+      "graph_id": 5,
+      "input_stats": {
+        "vertices": 25,
+        "edges": 25
+      },
+      "prim": {
+        "mst_edges": [
+          {
+            "from": "V0",
+            "to": "V1",
+            "weight": 2
+          },
+          {
+            "from": "V1",
+            "to": "V2",
+            "weight": 3
+          },
+          {
+            "from": "V0",
+            "to": "V5",
+            "weight": 4
+          },
+          {
+            "from": "V5",
+            "to": "V9",
+            "weight": 3
+          },
+          {
+            "from": "V2",
+            "to": "V6",
+            "weight": 5
+          },
+          {
+            "from": "V9",
+            "to": "V13",
+            "weight": 7
+          },
+          {
+            "from": "V13",
+            "to": "V17",
+            "weight": 6
+          },
+          {
+            "from": "V6",
+            "to": "V10",
+            "weight": 8
+          },
+          {
+            "from": "V10",
+            "to": "V20",
+            "weight": 7
+          },
+          {
+            "from": "V20",
+            "to": "V24",
+            "weight": 6
+          },
+          {
+            "from": "V20",
+            "to": "V16",
+            "weight": 8
+          },
+          {
+            "from": "V9",
+            "to": "V3",
+            "weight": 8
+          },
+          {
+            "from": "V3",
+            "to": "V7",
+            "weight": 6
+          },
+          {
+            "from": "V7",
+            "to": "V11",
+            "weight": 6
+          },
+          {
+            "from": "V11",
+            "to": "V15",
+            "weight": 4
+          },
+          {
+            "from": "V15",
+            "to": "V19",
+            "weight": 5
+          },
+          {
+            "from": "V10",
+            "to": "V14",
+            "weight": 9
+          },
+          {
+            "from": "V14",
+            "to": "V8",
+            "weight": 5
+          },
+          {
+            "from": "V8",
+            "to": "V12",
+            "weight": 5
+          },
+          {
+            "from": "V8",
+            "to": "V4",
+            "weight": 7
+          },
+          {
+            "from": "V17",
+            "to": "V21",
+            "weight": 9
+          },
+          {
+            "from": "V14",
+            "to": "V18",
+            "weight": 11
+          },
+          {
+            "from": "V18",
+            "to": "V22",
+            "weight": 7
+          },
+          {
+            "from": "V19",
+            "to": "V23",
+            "weight": 12
+          }
+        ],
+        "total_cost": 153,
+        "operations_count": 600,
+        "execution_time_ms": 0.5418
+      },
+      "kruskal": {
+        "mst_edges": [
+          {
+            "from": "V0",
+            "to": "V1",
+            "weight": 2
+          },
+          {
+            "from": "V1",
+            "to": "V2",
+            "weight": 3
+          },
+          {
+            "from": "V5",
+            "to": "V9",
+            "weight": 3
+          },
+          {
+            "from": "V0",
+            "to": "V5",
+            "weight": 4
+          },
+          {
+            "from": "V11",
+            "to": "V15",
+            "weight": 4
+          },
+          {
+            "from": "V2",
+            "to": "V6",
+            "weight": 5
+          },
+          {
+            "from": "V8",
+            "to": "V12",
+            "weight": 5
+          },
+          {
+            "from": "V15",
+            "to": "V19",
+            "weight": 5
+          },
+          {
+            "from": "V8",
+            "to": "V14",
+            "weight": 5
+          },
+          {
+            "from": "V3",
+            "to": "V7",
+            "weight": 6
+          },
+          {
+            "from": "V7",
+            "to": "V11",
+            "weight": 6
+          },
+          {
+            "from": "V13",
+            "to": "V17",
+            "weight": 6
+          },
+          {
+            "from": "V20",
+            "to": "V24",
+            "weight": 6
+          },
+          {
+            "from": "V4",
+            "to": "V8",
+            "weight": 7
+          },
+          {
+            "from": "V9",
+            "to": "V13",
+            "weight": 7
+          },
+          {
+            "from": "V18",
+            "to": "V22",
+            "weight": 7
+          },
+          {
+            "from": "V10",
+            "to": "V20",
+            "weight": 7
+          },
+          {
+            "from": "V6",
+            "to": "V10",
+            "weight": 8
+          },
+          {
+            "from": "V16",
+            "to": "V20",
+            "weight": 8
+          },
+          {
+            "from": "V3",
+            "to": "V9",
+            "weight": 8
+          },
+          {
+            "from": "V10",
+            "to": "V14",
+            "weight": 9
+          },
+          {
+            "from": "V17",
+            "to": "V21",
+            "weight": 9
+          },
+          {
+            "from": "V14",
+            "to": "V18",
+            "weight": 11
+          },
+          {
+            "from": "V19",
+            "to": "V23",
+            "weight": 12
+          }
+        ],
+        "total_cost": 153,
+        "operations_count": 25,
+        "execution_time_ms": 0.2016
+      }
+    },
+    {
+      "graph_id": 6,
+      "input_stats": {
+        "vertices": 30,
+        "edges": 40
+      },
+      "prim": {
+        "mst_edges": [
+          {
+            "from": "V0",
+            "to": "V1",
+            "weight": 1
+          },
+          {
+            "from": "V0",
+            "to": "V5",
+            "weight": 1
+          },
+          {
+            "from": "V0",
+            "to": "V3",
+            "weight": 2
+          },
+          {
+            "from": "V5",
+            "to": "V7",
+            "weight": 2
+          },
+          {
+            "from": "V0",
+            "to": "V2",
+            "weight": 3
+          },
+          {
+            "from": "V2",
+            "to": "V4",
+            "weight": 2
+          },
+          {
+            "from": "V7",
+            "to": "V9",
+            "weight": 4
+          },
+          {
+            "from": "V9",
+            "to": "V10",
+            "weight": 1
+          },
+          {
+            "from": "V9",
+            "to": "V8",
+            "weight": 2
+          },
+          {
+            "from": "V8",
+            "to": "V6",
+            "weight": 3
+          },
+          {
+            "from": "V10",
+            "to": "V11",
+            "weight": 3
+          },
+          {
+            "from": "V11",
+            "to": "V13",
+            "weight": 2
+          },
+          {
+            "from": "V11",
+            "to": "V12",
+            "weight": 4
+          },
+          {
+            "from": "V12",
+            "to": "V14",
+            "weight": 6
+          },
+          {
+            "from": "V13",
+            "to": "V15",
+            "weight": 7
+          },
+          {
+            "from": "V15",
+            "to": "V17",
+            "weight": 3
+          },
+          {
+            "from": "V17",
+            "to": "V19",
+            "weight": 5
+          },
+          {
+            "from": "V19",
+            "to": "V21",
+            "weight": 3
+          },
+          {
+            "from": "V21",
+            "to": "V23",
+            "weight": 5
+          },
+          {
+            "from": "V23",
+            "to": "V25",
+            "weight": 2
+          },
+          {
+            "from": "V25",
+            "to": "V27",
+            "weight": 6
+          },
+          {
+            "from": "V27",
+            "to": "V29",
+            "weight": 7
+          },
+          {
+            "from": "V14",
+            "to": "V16",
+            "weight": 8
+          },
+          {
+            "from": "V16",
+            "to": "V18",
+            "weight": 4
+          },
+          {
+            "from": "V18",
+            "to": "V20",
+            "weight": 6
+          },
+          {
+            "from": "V20",
+            "to": "V22",
+            "weight": 7
+          },
+          {
+            "from": "V22",
+            "to": "V24",
+            "weight": 4
+          },
+          {
+            "from": "V24",
+            "to": "V26",
+            "weight": 3
+          },
+          {
+            "from": "V26",
+            "to": "V28",
+            "weight": 5
+          }
+        ],
+        "total_cost": 111,
+        "operations_count": 1160,
+        "execution_time_ms": 0.5846
+      },
+      "kruskal": {
+        "mst_edges": [
+          {
+            "from": "V0",
+            "to": "V1",
+            "weight": 1
+          },
+          {
+            "from": "V0",
+            "to": "V5",
+            "weight": 1
+          },
+          {
+            "from": "V9",
+            "to": "V10",
+            "weight": 1
+          },
+          {
+            "from": "V0",
+            "to": "V3",
+            "weight": 2
+          },
+          {
+            "from": "V2",
+            "to": "V4",
+            "weight": 2
+          },
+          {
+            "from": "V5",
+            "to": "V7",
+            "weight": 2
+          },
+          {
+            "from": "V8",
+            "to": "V9",
+            "weight": 2
+          },
+          {
+            "from": "V11",
+            "to": "V13",
+            "weight": 2
+          },
+          {
+            "from": "V23",
+            "to": "V25",
+            "weight": 2
+          },
+          {
+            "from": "V0",
+            "to": "V2",
+            "weight": 3
+          },
+          {
+            "from": "V6",
+            "to": "V8",
+            "weight": 3
+          },
+          {
+            "from": "V10",
+            "to": "V11",
+            "weight": 3
+          },
+          {
+            "from": "V15",
+            "to": "V17",
+            "weight": 3
+          },
+          {
+            "from": "V19",
+            "to": "V21",
+            "weight": 3
+          },
+          {
+            "from": "V24",
+            "to": "V26",
+            "weight": 3
+          },
+          {
+            "from": "V7",
+            "to": "V9",
+            "weight": 4
+          },
+          {
+            "from": "V11",
+            "to": "V12",
+            "weight": 4
+          },
+          {
+            "from": "V16",
+            "to": "V18",
+            "weight": 4
+          },
+          {
+            "from": "V22",
+            "to": "V24",
+            "weight": 4
+          },
+          {
+            "from": "V17",
+            "to": "V19",
+            "weight": 5
+          },
+          {
+            "from": "V21",
+            "to": "V23",
+            "weight": 5
+          },
+          {
+            "from": "V26",
+            "to": "V28",
+            "weight": 5
+          },
+          {
+            "from": "V12",
+            "to": "V14",
+            "weight": 6
+          },
+          {
+            "from": "V18",
+            "to": "V20",
+            "weight": 6
+          },
+          {
+            "from": "V25",
+            "to": "V27",
+            "weight": 6
+          },
+          {
+            "from": "V13",
+            "to": "V15",
+            "weight": 7
+          },
+          {
+            "from": "V20",
+            "to": "V22",
+            "weight": 7
+          },
+          {
+            "from": "V27",
+            "to": "V29",
+            "weight": 7
+          },
+          {
+            "from": "V14",
+            "to": "V16",
+            "weight": 8
+          }
+        ],
+        "total_cost": 111,
+        "operations_count": 40,
+        "execution_time_ms": 0.6225
+      }
+    }
+  ]
+}
