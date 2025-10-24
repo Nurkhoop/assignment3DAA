@@ -158,7 +158,17 @@ Approximate number of operations (loops, comparisons, updates) for each algorith
 
 ---
 
-## 10. Conclusions
+## 10. Empirical Validation 
+
+![Validation graphic](src/main/resources/Validation/Empirical1.png)
+![Validation graphic 2](src/main/resources/Validation/Empirical2.png)
+
+From the graphics, we can see that the real operation counts are very close to the expected theoretical curves.
+Prim’s algorithm shows a clear quadratic growth (O(V²)), while Kruskal’s grows much slower, close to O(E log E).
+All data points almost match the expected trend, which means the practical results confirm the theory.
+So, both algorithms behave exactly as predicted, and the experiment proves their time complexity in practice.
+
+## 11. Conclusions
 
 Based on the theoretical analysis and experimental results, the following conclusions can be made regarding the choice of MST algorithm under different conditions:
 
